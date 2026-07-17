@@ -1,0 +1,5 @@
+# Custom user makefile to override default build settings
+# This file is included by Debug/makefile if it exists
+
+# Add --no-warn-rwx to prevent false-positive warning from GCC 14.3+
+LDFLAGS += -Wl,--no-warn-rwx

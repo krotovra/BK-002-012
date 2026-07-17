@@ -60,8 +60,8 @@ all: main-build
 main-build: Genetic.elf secondary-outputs
 
 # Tool invocations
-Genetic.elf Genetic.map: $(OBJS) $(USER_OBJS) C:\Users\krotov.r\Desktop\КД\БК.002-0012\ Стенд\ электрифицированный\ Генетические\ основы\ селекции\ растений\GeneticSelection\Genetic\STM32F103C8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Genetic.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m3 -T"C:\Users\krotov.r\Desktop\КД\БК.002-0012 Стенд электрифицированный Генетические основы селекции растений\GeneticSelection\Genetic\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Genetic.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Genetic.elf Genetic.map: $(OBJS) $(USER_OBJS) C:\Users\krotov.r\Documents\GitHub\BK-002-012\STM32F103C8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Genetic.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m3 -T"C:\Users\krotov.r\Documents\GitHub\BK-002-012\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Genetic.map" -Wl,--gc-sections -static -Wl,--no-warn-rwx-segments --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
