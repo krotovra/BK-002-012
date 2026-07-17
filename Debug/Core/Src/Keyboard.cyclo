@@ -1,0 +1,6 @@
+../Core/Src/Keyboard.c:19:7:KeyboardGetLockState	1
+../Core/Src/Keyboard.c:24:7:ButtonRead	16
+../Core/Src/Keyboard.c:72:6:ButtonProcess	31
+../Core/Src/Keyboard.c:141:6:KeyboardInit	2
+../Core/Src/Keyboard.c:151:6:KeyboardRead	2
+../Core/Src/Keyboard.c:161:6:KeyboardProcess	8

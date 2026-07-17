@@ -1,0 +1,8 @@
+../Core/Src/StandProcessor.c:24:6:StandProcessor_Init	1
+../Core/Src/StandProcessor.c:35:6:StandProcessor_RemainingQuestionCountDec	2
+../Core/Src/StandProcessor.c:44:6:StandProcessor_CheckOldQuestion	2
+../Core/Src/StandProcessor.c:56:6:StandProcessor_GetInfo	1
+../Core/Src/StandProcessor.c:62:6:StandProcessor_AskNextQuestion	1
+../Core/Src/StandProcessor.c:109:6:StandProcessor_LearningStart	1
+../Core/Src/StandProcessor.c:72:6:StandProcessor_GetInfo_SetAnswer	6
+../Core/Src/StandProcessor.c:119:6:StandProcessor_ControlStart	1
